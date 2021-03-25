@@ -5,7 +5,7 @@ Tools of Colors offers different materials used for crafting. Here you can see l
 Green feather
 
 "Better than a normal one" - tooltip
-max stack = 999
+
  
 Worth 10 gold.
 
@@ -17,7 +17,7 @@ Crafted using:
 Crystals
 
 "Might be used to craft something" - tooltip
-max stack = 999
+
 
 Worth 10 gold.
 
@@ -28,7 +28,7 @@ Crafted using:
 Yellow small rock
 
 "Don't step on it" - tooltip
-max stack = 999
+
 
 Worth 5 gold.
 
@@ -40,7 +40,7 @@ Crafted using:
 Old Gem
 
 "Looks very old" - tooltip
-max stack = 999
+
 
 Worth 2 platinum.
 
@@ -54,7 +54,7 @@ Crafted using:
 Hexa matter
 
 "Looks precious :D" - tooltip
-max stack = 999
+
 
 Worth 5 gold.
 
@@ -67,7 +67,7 @@ Mecha
 
 "Mechanical piece
 Looks dangerous" - tooltip
-max stack = 999
+
 
 Worth 5 gold.
 
